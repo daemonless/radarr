@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T14:25:06Z",
+  "generated": "2026-12-23T23:56:47Z",
   "image": "radarr",
   "tags": {
     "develop": {
@@ -1040,9 +1040,9 @@
       }
     },
     "latest": {
-      "app_version": "7.0.3.10918",
+      "app_version": "7.1.2.11103",
       "arch": "amd64",
-      "generated": "2026-12-14T14:23:26Z",
+      "generated": "2026-12-23T23:56:05Z",
       "packages": {
         "dotnet": [
           {
@@ -1053,7 +1053,7 @@
           {
             "name": "Dapper",
             "purl": "",
-            "version": "2.1.89"
+            "version": "2.1.100"
           },
           {
             "name": "Diacritical.Net",
@@ -1143,167 +1143,167 @@
           {
             "name": "Microsoft.AspNetCore.App.Runtime.freebsd-x64",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.AspNetCore.Authentication.OpenIdConnect",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.AspNetCore.Cryptography.Internal",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.AspNetCore.Cryptography.KeyDerivation",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Bcl.Cryptography",
             "purl": "",
-            "version": "10.0.2"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Configuration",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Configuration.Abstractions",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Configuration.Binder",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Configuration.CommandLine",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Configuration.EnvironmentVariables",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Configuration.FileExtensions",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Configuration.Json",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Configuration.UserSecrets",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.DependencyInjection",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Diagnostics",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Diagnostics.Abstractions",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.FileProviders.Abstractions",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.FileProviders.Physical",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.FileSystemGlobbing",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Hosting",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Hosting.Abstractions",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Hosting.WindowsServices",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Logging",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Logging.Abstractions",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Logging.Configuration",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Logging.Console",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Logging.Debug",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Logging.EventLog",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Logging.EventSource",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Options",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Options.ConfigurationExtensions",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.Extensions.Primitives",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.IdentityModel.Abstractions",
@@ -1338,7 +1338,7 @@
           {
             "name": "Microsoft.NETCore.App.Runtime.freebsd-x64",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "Microsoft.OpenApi",
@@ -1403,7 +1403,7 @@
           {
             "name": "Npgsql",
             "purl": "",
-            "version": "10.0.3"
+            "version": "10.0.4"
           },
           {
             "name": "Openur.FFMpegCore",
@@ -1413,7 +1413,7 @@
           {
             "name": "Openur.FFprobeStatic",
             "purl": "",
-            "version": "9.0.2.508"
+            "version": "9.1.0.534"
           },
           {
             "name": "Openur.Mono.Unix",
@@ -1533,12 +1533,12 @@
           {
             "name": "System.Data.SQLite",
             "purl": "",
-            "version": "2.0.4"
+            "version": "2.0.5"
           },
           {
             "name": "System.Diagnostics.EventLog",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "System.Drawing.Common",
@@ -1573,7 +1573,7 @@
           {
             "name": "System.Security.Cryptography.Pkcs",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "System.Security.Principal.Windows",
@@ -1583,7 +1583,7 @@
           {
             "name": "System.ServiceProcess.ServiceController",
             "purl": "",
-            "version": "10.0.15"
+            "version": "10.0.16"
           },
           {
             "name": "System.Text.Encoding.CodePages",
